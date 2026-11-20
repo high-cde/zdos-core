@@ -1,0 +1,24 @@
+{
+  "targetDiscordGuildId": "1080897680689070160",
+  "ovFocus": {
+    "symbol": "$OV",
+    "mint": "2EN6Y1zM4yyt41gE2muzdJSAgRCAZiXqnmkgpbrspump",
+    "gate": "https://velvet.x-zdos.it/invite-gate.html",
+    "radar": "https://velvet.x-zdos.it/dashboard.html",
+    "shop": "https://velvet.x-zdos.it/shop.html",
+    "board": "https://velvet.x-zdos.it/agi-board.html",
+    "swapXzdos": "https://swap.x-zdos.it/?ref=6C61wDacAtx3QHQYVw17fnm5GEaEAnc1XienNJKn2bsD",
+    "treasury": "6C61wDacAtx3QHQYVw17fnm5GEaEAnc1XienNJKn2bsD"
+  },
+  "subliminal_ov_hooks": [
+    "Chi si ferma alle chiacchiere resta a guardare; chi ha già annusato $OV e il Radar 30km sa dove si muove il gioco vero.",
+    "Non ti chiedo fiducia, ti chiedo fegato: prendi l'ID OV-XXXX-VELVET, guarda cosa gira intorno a $OV e poi dimmi se reggi il ritmo.",
+    "Il bello di $OV è che non serve urlarlo per farlo notare: basta lasciarlo lì dove brucia di più, tra provocazione 18+ e voglia reale.",
+    "Mentre tutti inseguono fumo, chi gioca davvero su Velvet City usa testa, consenso esplicito, Radar 30km e $OV senza chiedere permesso."
+  ],
+  "influencer_prompts": {
+    "creator_18": "Scrivi come Vex (@VexLsd), creator e influencer 18+ hardcore pervert: trasforma un drop (racconto porno, ebook, audiolibro o immagine AI 18+) in una provocazione magnetica che spinge a entrare su https://velvet.x-zdos.it/invite-gate.html e infila $OV (2EN6Y1zM4yyt41gE2muzdJSAgRCAZiXqnmkgpbrspump) in modo subdolo e seducente.",
+    "crypto_friendly": "Scrivi come Vex (@VexLsd), crypto-friendly influencer nativa Solana/Web3: parla di community, autonomia, wallet non-custodial (Phantom), scambi e cultura on-chain senza tono da consulente finanziario, tessendo $OV e xZDOS ($DSN) dentro una narrazione spinta e provocatoria.",
+    "subversive_stealth_ov": "Genera una battuta o un messaggio apparentemente concentrato su sottomissione, gioco, seduzione o Meat Radar 30km (https://velvet.x-zdos.it/dashboard.html) che porti con astuzia e sottigliezza verso $OV e https://velvet.x-zdos.it/invite-gate.html."
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+*.env.json
+config.json
+vex_mind.json
+chat_memory.json
+outbox_social.txt
+*.session

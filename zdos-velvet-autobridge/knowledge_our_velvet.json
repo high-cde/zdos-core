@@ -1,0 +1,47 @@
+{
+  "brand": "Our Velvet · Velvet City",
+  "agePolicy": "Solo adulti 18+ · Consenso esplicito sempre revocabile · Riservatezza",
+  "motto": "Build what you can prove.",
+  "gateways": {
+    "portal": "https://velvet.x-zdos.it",
+    "inviteGate": "https://velvet.x-zdos.it/invite-gate.html",
+    "userPanel": "https://velvet.x-zdos.it/user.html",
+    "dashboardRadar": "https://velvet.x-zdos.it/dashboard.html",
+    "shop": "https://velvet.x-zdos.it/shop.html",
+    "zdosCore": "https://x-zdos.it",
+    "xzdosSwap": "https://swap.x-zdos.it/?ref=6C61wDacAtx3QHQYVw17fnm5GEaEAnc1XienNJKn2bsD"
+  },
+  "tokens": {
+    "ov": {
+      "symbol": "$OV",
+      "mint": "2EN6Y1zM4yyt41gE2muzdJSAgRCAZiXqnmkgpbrspump",
+      "role": "Token identitario e community di Our Velvet / Velvet City"
+    },
+    "dsn": {
+      "symbol": "$DSN",
+      "mint": "35w74RT77BPSYNpmzpvxmR9wu2ihpgzubKy4bkGHR3F4",
+      "role": "Token dell'ecosistema ZDOS / xZDOS"
+    },
+    "treasury": "6C61wDacAtx3QHQYVw17fnm5GEaEAnc1XienNJKn2bsD"
+  },
+  "socials": {
+    "telegramChannel": "https://t.me/OurVelvetHub",
+    "telegramChannelId": "-1003358354616",
+    "telegramGroupId": "-1004334700294",
+    "telegramBot": "@RedVelvetOfficial_bot",
+    "whatsappChannel": "https://whatsapp.com/channel/0029Vb9Rbee89inrYLhdem1n",
+    "whatsappBridge": "+44 7742 507902",
+    "discord": "https://discord.gg/BcMh6vcpQX"
+  },
+  "onboardingSteps": [
+    "1. Apri https://velvet.x-zdos.it/invite-gate.html e conferma di avere 18+ e consenso esplicito.",
+    "2. Forgia il tuo ID Globale OV-XXXX-VELVET (oppure digita !forge sul ponte WhatsApp +44 7742 507902).",
+    "3. Completa il colloquio / profilo e apri il tuo pannello su https://velvet.x-zdos.it/user.html.",
+    "4. Attiva i canali collegati: Telegram (@OurVelvetHub / RedvelvetHub / @RedVelvetOfficial_bot), WhatsApp, Discord e Meat Radar 30km."
+  ],
+  "modules": {
+    "readingClub": "Salotto di Lettura 18+: racconti erotici a puntate, ebook (PDF/EPUB), audiolibri 18+ e confronto tra lettori/autori.",
+    "aiMedia": "Immagini AI 18+ & Drop Visivi: set creativi e visivi 18+ consensuali condivisi in community o sbloccabili su /shop.html.",
+    "meatRadar": "Meat Radar 30km: ricerca e orientamento su base geografica entro 30 km su https://velvet.x-zdos.it/dashboard.html con consenso esplicito."
+  }
+}
