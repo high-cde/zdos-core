@@ -156,7 +156,7 @@ function startMesh() {
 
           if (txt.startsWith('!sissy')) {
             const customPrompt = txt.replace(/^!sissy\s*/i, '').trim() || undefined;
-            const r = await fetch('http://127.0.0.1:4190/api/sissy', {
+            const r = await fetch('http://127.0.0.1:4191/api/sissy', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({ prompt: customPrompt })
@@ -174,7 +174,7 @@ function startMesh() {
 
           if (txt.startsWith('!drop')) {
             const theme = txt.replace(/^!drop\s*/i, '').trim() || undefined;
-            const r = await fetch('http://127.0.0.1:4190/api/publish', {
+            const r = await fetch('http://127.0.0.1:4191/api/publish', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify({ theme })

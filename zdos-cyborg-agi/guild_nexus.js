@@ -238,9 +238,9 @@ function startScheduler() {
   }, 25000);
 }
 
-// API HTTP locale + Bacheca dedicata su 127.0.0.1:4190
+// API HTTP locale + Bacheca dedicata su 127.0.0.1:4191
 function startApiServer() {
-  const port = Number(process.env.GUILD_API_PORT || 4190);
+  const port = Number(process.env.GUILD_API_PORT || 4191);
   const server = http.createServer(async (req, res) => {
     const url = new URL(req.url, `http://127.0.0.1:${port}`);
 
